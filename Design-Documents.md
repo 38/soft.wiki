@@ -15,8 +15,8 @@ The runtime library try to run complied code, initialize the runtime environment
 
 To learn more about each part: 
 
--For Symbolic Library: [[Symbolic Operator Library]] 
--For Linker Library: [[Linker Library]] and [[Device Library]] 
--For Runtime Library: [[Runtime Library]] and [[Device Runtime]]
+- For Symbolic Library: [[Symbolic Operator Library]] 
+- For Linker Library: [[Linker Library]] and [[Device Library]] 
+- For Runtime Library: [[Runtime Library]] and [[Device Runtime]]
 
  
